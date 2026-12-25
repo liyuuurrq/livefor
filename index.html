@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#150330" />
+    <meta
+      name="description"
+      content="Livefor — aplikasi Rencana Anggaran Biaya (RAB) dan Tracking Proyek dengan jadwal pelaksanaan & kurva S untuk arsitektur & konstruksi. Data tersimpan di browser Anda."
+    />
+    <link rel="icon" href="data:," />
+    <title>Livefor — RAB &amp; Tracking Proyek</title>
+    <link rel="stylesheet" href="assets/main.css" />
+    <link rel="stylesheet" href="assets/kurva-s.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #150330;
+      }
+      /* Phone tap targets: at least 32px tall. */
+      button,
+      [role="button"],
+      select,
+      summary,
+      input:not([type="checkbox"], [type="radio"]) {
+        min-height: 2rem;
+      }
+      body {
+        padding-bottom: max(
+          env(safe-area-inset-bottom, 0px),
+          var(--bottom-padding, 0px)
+        );
+      }
+    </style>
+  </head>
+  <body>
+    <div data-livefor-root=""></div>
+    <script src="assets/main.js"></script>
+  </body>
+</html>
