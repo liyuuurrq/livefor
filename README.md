@@ -26,6 +26,7 @@ atau deploy langsung ke Vercel / GitHub Pages.
 ## Struktur
 
 - `index.html` — halaman utama
-- `assets/main.js` — aplikasi (bundle)
+- `assets/main.js` — aplikasi (bundle; gambar blob & hero tertanam di dalamnya)
 - `assets/main.css` — gaya utama
 - `assets/kurva-s.css` — gaya tab Jadwal & Kurva S
+- `assets/tracking-pdf.js` — pembuat PDF laporan B-02 (dimuat saat unduh PDF)
